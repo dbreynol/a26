@@ -29,7 +29,7 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js" integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2" crossorigin="anonymous"></script><script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8d3ad9c781c51ccd60b292c95058b2c2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-cb61c712ca1a7fe70a83faed8e4da2d7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -74,9 +74,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
-
-<script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
 
 
 <link rel="stylesheet" href="../styles.css">
@@ -151,87 +148,21 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div id="12f19466" class="cell" data-execution_count="1">
-<div class="cell-output cell-output-stdout">
-<pre><code>Downloaded 1,152 observations</code></pre>
-</div>
+<div id="8046f936" class="cell" data-execution_count="3">
 <div class="cell-output cell-output-display">
 <div>
-
-
-<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
-<thead>
-<tr class="header">
-<th data-quarto-table-cell-role="th"></th>
-<th data-quarto-table-cell-role="th">interval_start_local</th>
-<th data-quarto-table-cell-role="th">interval_start_utc</th>
-<th data-quarto-table-cell-role="th">interval_end_local</th>
-<th data-quarto-table-cell-role="th">interval_end_utc</th>
-<th data-quarto-table-cell-role="th">location</th>
-<th data-quarto-table-cell-role="th">location_type</th>
-<th data-quarto-table-cell-role="th">market</th>
-<th data-quarto-table-cell-role="th">spp</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<th data-quarto-table-cell-role="th">0</th>
-<td>2026-11-10 00:00:00-06:00</td>
-<td>2026-11-10 06:00:00+00:00</td>
-<td>2026-11-10 00:15:00-06:00</td>
-<td>2026-11-10 06:15:00+00:00</td>
-<td>LZ_HOUSTON</td>
-<td>Load Zone</td>
-<td>REAL_TIME_15_MIN</td>
-<td>34.02</td>
-</tr>
-<tr class="even">
-<th data-quarto-table-cell-role="th">1</th>
-<td>2026-11-10 00:00:00-06:00</td>
-<td>2026-11-10 06:00:00+00:00</td>
-<td>2026-11-10 00:15:00-06:00</td>
-<td>2026-11-10 06:15:00+00:00</td>
-<td>LZ_NORTH</td>
-<td>Load Zone</td>
-<td>REAL_TIME_15_MIN</td>
-<td>22.73</td>
-</tr>
-<tr class="odd">
-<th data-quarto-table-cell-role="th">2</th>
-<td>2026-11-10 00:00:00-06:00</td>
-<td>2026-11-10 06:00:00+00:00</td>
-<td>2026-11-10 00:15:00-06:00</td>
-<td>2026-11-10 06:15:00+00:00</td>
-<td>LZ_SOUTH</td>
-<td>Load Zone</td>
-<td>REAL_TIME_15_MIN</td>
-<td>45.99</td>
-</tr>
-<tr class="even">
-<th data-quarto-table-cell-role="th">3</th>
-<td>2026-11-10 00:00:00-06:00</td>
-<td>2026-11-10 06:00:00+00:00</td>
-<td>2026-11-10 00:15:00-06:00</td>
-<td>2026-11-10 06:15:00+00:00</td>
-<td>LZ_WEST</td>
-<td>Load Zone</td>
-<td>REAL_TIME_15_MIN</td>
-<td>134.03</td>
-</tr>
-<tr class="odd">
-<th data-quarto-table-cell-role="th">4</th>
-<td>2026-11-10 00:15:00-06:00</td>
-<td>2026-11-10 06:15:00+00:00</td>
-<td>2026-11-10 00:30:00-06:00</td>
-<td>2026-11-10 06:30:00+00:00</td>
-<td>LZ_HOUSTON</td>
-<td>Load Zone</td>
-<td>REAL_TIME_15_MIN</td>
-<td>34.64</td>
-</tr>
-</tbody>
-</table>
-
+<figure class="figure">
+<p><img src="ercot_files/figure-html/cell-4-output-1.png" width="602" height="482" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<div id="bbedbb30" class="cell" data-execution_count="4">
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="ercot_files/figure-html/cell-5-output-1.png" width="610" height="481" class="figure-img"></p>
+</figure>
 </div>
 </div>
 </div>
