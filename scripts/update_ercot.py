@@ -6,7 +6,7 @@ client = GridStatusClient()
 
 # Fetch the previous 3 complete UTC days
 end = datetime.now(timezone.utc).date()
-start = end - timedelta(days=3)
+start = end - timedelta(days=30)
 
 df = client.get_dataset(
     "ercot_spp_real_time_15_min",
