@@ -29,7 +29,7 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js" integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2" crossorigin="anonymous"></script><script src="../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
@@ -74,6 +74,9 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
+
+<script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
 
 
 <link rel="stylesheet" href="../styles.css">
@@ -152,7 +155,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="ercot_files/figure-html/cell-4-output-1.png" width="602" height="482" class="figure-img"></p>
+<p><img src="ercot_files/figure-html/cell-4-output-1.png" width="618" height="482" class="figure-img"></p>
 </figure>
 </div>
 </div>
@@ -161,7 +164,372 @@ ul.task-list li input[type="checkbox"] {
 <div class="cell-output cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="ercot_files/figure-html/cell-5-output-1.png" width="610" height="481" class="figure-img"></p>
+<p><img src="ercot_files/figure-html/cell-5-output-1.png" width="585" height="481" class="figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<div id="b34f7352" class="cell" data-execution_count="5">
+<div class="cell-output cell-output-display" data-execution_count="5">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">mean</th>
+<th data-quarto-table-cell-role="th">median</th>
+<th data-quarto-table-cell-role="th">std</th>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">location</th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">LZ_HOUSTON</th>
+<td>30.228372</td>
+<td>29.055</td>
+<td>15.128478</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">LZ_NORTH</th>
+<td>28.841167</td>
+<td>24.025</td>
+<td>34.886967</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">LZ_SOUTH</th>
+<td>30.900139</td>
+<td>25.090</td>
+<td>38.513415</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">LZ_WEST</th>
+<td>38.348101</td>
+<td>27.585</td>
+<td>42.157091</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<div id="67fa9574" class="cell" data-execution_count="6">
+<div class="cell-output cell-output-display" data-execution_count="6">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">mean</th>
+<th data-quarto-table-cell-role="th">std</th>
+<th data-quarto-table-cell-role="th">pct_negative</th>
+<th data-quarto-table-cell-role="th">pct_above_100</th>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">location</th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">LZ_HOUSTON</th>
+<td>30.228372</td>
+<td>15.128478</td>
+<td>1.562500</td>
+<td>0.312500</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">LZ_NORTH</th>
+<td>28.841167</td>
+<td>34.886967</td>
+<td>4.027778</td>
+<td>2.326389</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">LZ_SOUTH</th>
+<td>30.900139</td>
+<td>38.513415</td>
+<td>1.701389</td>
+<td>1.875000</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">LZ_WEST</th>
+<td>38.348101</td>
+<td>42.157091</td>
+<td>7.500000</td>
+<td>5.868056</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<div id="5ee98529" class="cell" data-execution_count="7">
+<div class="cell-output cell-output-display" data-execution_count="7">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">meanp</th>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">interval_start_local</th>
+<th data-quarto-table-cell-role="th"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-11-08 00:00:00-06:00</th>
+<td>55.563047</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-11-09 00:00:00-06:00</th>
+<td>53.082656</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-11-10 00:00:00-06:00</th>
+<td>51.650495</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-11-11 00:00:00-06:00</th>
+<td>96.348516</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-11-12 00:00:00-06:00</th>
+<td>50.731589</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-11-13 00:00:00-06:00</th>
+<td>32.701302</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-11-14 00:00:00-06:00</th>
+<td>22.007214</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-11-15 00:00:00-06:00</th>
+<td>39.240833</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-11-16 00:00:00-06:00</th>
+<td>44.461380</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-11-17 00:00:00-06:00</th>
+<td>28.375417</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-11-18 00:00:00-06:00</th>
+<td>24.354010</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-11-19 00:00:00-06:00</th>
+<td>26.315938</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-11-20 00:00:00-06:00</th>
+<td>19.094245</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-11-21 00:00:00-06:00</th>
+<td>28.599349</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-11-22 00:00:00-06:00</th>
+<td>19.738229</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-11-23 00:00:00-06:00</th>
+<td>21.060781</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-11-24 00:00:00-06:00</th>
+<td>36.067109</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-11-25 00:00:00-06:00</th>
+<td>33.785182</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-11-26 00:00:00-06:00</th>
+<td>29.159505</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-11-27 00:00:00-06:00</th>
+<td>19.289714</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-11-28 00:00:00-06:00</th>
+<td>9.898229</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-11-29 00:00:00-06:00</th>
+<td>11.708854</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-11-30 00:00:00-06:00</th>
+<td>22.925573</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-12-01 00:00:00-06:00</th>
+<td>28.797448</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-12-02 00:00:00-06:00</th>
+<td>18.807188</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-12-03 00:00:00-06:00</th>
+<td>25.378542</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-12-04 00:00:00-06:00</th>
+<td>31.459740</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-12-05 00:00:00-06:00</th>
+<td>31.750807</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2026-12-06 00:00:00-06:00</th>
+<td>12.799870</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2026-12-07 00:00:00-06:00</th>
+<td>37.230573</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<div id="d299b236" class="cell" data-execution_count="8">
+<div class="cell-output cell-output-display" data-execution_count="8">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">location</th>
+<th data-quarto-table-cell-role="th">mean</th>
+<th data-quarto-table-cell-role="th">median</th>
+<th data-quarto-table-cell-role="th">max</th>
+<th data-quarto-table-cell-role="th">min</th>
+<th data-quarto-table-cell-role="th">std</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">0</th>
+<td>LZ_HOUSTON</td>
+<td>30.228372</td>
+<td>29.055</td>
+<td>151.12</td>
+<td>-19.53</td>
+<td>15.128478</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">1</th>
+<td>LZ_NORTH</td>
+<td>28.841167</td>
+<td>24.025</td>
+<td>916.74</td>
+<td>-21.25</td>
+<td>34.886967</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2</th>
+<td>LZ_SOUTH</td>
+<td>30.900139</td>
+<td>25.090</td>
+<td>709.79</td>
+<td>-18.21</td>
+<td>38.513415</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">3</th>
+<td>LZ_WEST</td>
+<td>38.348101</td>
+<td>27.585</td>
+<td>911.01</td>
+<td>-11.85</td>
+<td>42.157091</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<div id="da17683f" class="cell" data-execution_count="9">
+<div class="cell-output cell-output-display" data-execution_count="9">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">location</th>
+<th data-quarto-table-cell-role="th">prop_net</th>
+<th data-quarto-table-cell-role="th">prop_hi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">0</th>
+<td>LZ_HOUSTON</td>
+<td>0.015625</td>
+<td>0.003125</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">1</th>
+<td>LZ_NORTH</td>
+<td>0.040278</td>
+<td>0.023264</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2</th>
+<td>LZ_SOUTH</td>
+<td>0.017014</td>
+<td>0.018750</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">3</th>
+<td>LZ_WEST</td>
+<td>0.075000</td>
+<td>0.058681</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<div id="01c544d8" class="cell" data-execution_count="10">
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="ercot_files/figure-html/cell-11-output-1.png" width="594" height="431" class="figure-img"></p>
 </figure>
 </div>
 </div>
